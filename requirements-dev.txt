@@ -8,4 +8,4 @@ ruff>=0.17.3
 # El test de la configuración de Dependabot lee su YAML: sin esto, el propio test
 # se salta y la comprobación de que el bot cubre los tres archivos de
 # dependencias deja de existir sin que nadie lo note.
-pyyaml==6.0.3
+pyyaml==6.0.4
